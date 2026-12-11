@@ -56,3 +56,6 @@ modules:
         dest-filename: run.sh
         commands:
           - zypak-wrapper.sh /app/main/SimpliPlay "$@"
+      # fix metainfo for v2.3.4
+      - type: patch
+        path: patches/update-metainfo.patch
