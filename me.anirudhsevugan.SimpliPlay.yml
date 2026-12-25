@@ -47,8 +47,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/A-Star100/simpliplay-desktop
-        tag: release-2.3.9.0
-        commit: 1538d488d3cf1f3899c09e72e2a22e27f5f242df
+        tag: release-2.4.0.0
+        commit: 634335e3ba4dae2d75064f680ab6d1e3e48eef20
         dest: main
       - generated-sources.json
       # Wrapper to launch the app
